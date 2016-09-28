@@ -1,1 +1,1 @@
-Welcome to the ProjectConflux wiki!
+请参考[[游戏流程]]
